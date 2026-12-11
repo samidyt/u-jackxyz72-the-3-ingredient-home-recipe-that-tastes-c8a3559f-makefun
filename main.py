@@ -11,8 +11,8 @@ import os
 from pathlib import Path
 
 LINE = (
-    "Toss hot spaghetti with pecorino and cracked black pepper, "
-    "loosening with starchy pasta water until silky — "
+    "Toss hot spaghetti with pecorino and freshly cracked black pepper, "
+    "loosening with starchy pasta water until glossy — "
     "cacio e pepe like a Roman trattoria."
 )
 
